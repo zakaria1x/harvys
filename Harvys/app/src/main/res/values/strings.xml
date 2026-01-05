@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Harvy\'s</string>
+    
+    <!-- Authentication -->
+    <string name="login">Connexion</string>
+    <string name="register">Inscription</string>
+    <string name="email">Nom d\'utilisateur</string>
+    <string name="password">Mot de passe</string>
+    <string name="name">Nom</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+    <string name="already_have_account">Vous avez déjà un compte ?</string>
+    <string name="dont_have_account">Vous n\'avez pas de compte ?</string>
+    <string name="login_here">Se connecter</string>
+    <string name="register_here">S\'inscrire</string>
+    <string name="logout">Déconnexion</string>
+    
+    <!-- Home -->
+    <string name="home">Accueil</string>
+    <string name="search_costumes">Rechercher des costumes…</string>
+    <string name="available">Disponible</string>
+    <string name="unavailable">Non disponible</string>
+    <string name="per_day">/ jour</string>
+    
+    <!-- Costume Detail -->
+    <string name="costume_detail">Détails du costume</string>
+    <string name="description">Description</string>
+    <string name="category">Catégorie</string>
+    <string name="size">Taille</string>
+    <string name="price">Prix</string>
+    <string name="rent">Louer</string>
+    <string name="not_available_for_rent">Non disponible à la location</string>
+    
+    <!-- Rental -->
+    <string name="rental_form">Formulaire de location</string>
+    <string name="start_date">Date de début</string>
+    <string name="number_of_days">Nombre de jours</string>
+    <string name="total_price">Prix total</string>
+    <string name="submit_rental">Confirmer la location</string>
+    <string name="rental_success">Location effectuée avec succès !</string>
+    <string name="rental_error">Erreur lors de la location</string>
+    <string name="select_date">Sélectionner une date</string>
+    
+    <!-- My Rentals -->
+    <string name="my_rentals">Mes locations</string>
+    <string name="rental_status">Statut</string>
+    <string name="rented">En location</string>
+    <string name="returned">Retourné</string>
+    <string name="no_rentals">Aucune location trouvée</string>
+    
+    <!-- Profile -->
+    <string name="profile">Profil</string>
+    <string name="user_info">Informations utilisateur</string>
+    <string name="admin_panel">Panneau Admin</string>
+    <string name="theme">Thème</string>
+    <string name="light_mode">Mode clair</string>
+    <string name="dark_mode">Mode sombre</string>
+    
+    <!-- Admin -->
+    <string name="admin_dashboard">Tableau de bord Admin</string>
+    <string name="add_costume">Ajouter un costume</string>
+    <string name="edit_costume">Modifier le costume</string>
+    <string name="delete_costume">Supprimer le costume</string>
+    <string name="costume_name">Nom du costume</string>
+    <string name="costume_description">Description</string>
+    <string name="costume_category">Catégorie</string>
+    <string name="costume_size">Taille</string>
+    <string name="costume_price">Prix par jour</string>
+    <string name="costume_image_url">URL de l\'image</string>
+    <string name="costume_availability">Disponibilité</string>
+    <string name="save">Enregistrer</string>
+    <string name="cancel">Annuler</string>
+    <string name="delete_confirmation">Êtes-vous sûr de vouloir supprimer ce costume ?</string>
+    <string name="yes">Oui</string>
+    <string name="no">Non</string>
+    
+    <!-- Messages -->
+    <string name="loading">Chargement…</string>
+    <string name="error">Erreur</string>
+    <string name="success">Succès</string>
+    <string name="network_error">Erreur de connexion au serveur</string>
+    <string name="invalid_input">Veuillez remplir tous les champs</string>
+    <string name="login_success">Connexion réussie</string>
+    <string name="login_failed">Échec de la connexion</string>
+    <string name="register_success">Inscription réussie</string>
+    <string name="register_failed">Échec de l\'inscription</string>
+    <string name="passwords_dont_match">Les mots de passe ne correspondent pas</string>
+    <string name="admin_only">Accès réservé aux administrateurs</string>
+    
+    <!-- Navigation -->
+    <string name="navigation_home">Accueil</string>
+    <string name="navigation_rentals">Locations</string>
+    <string name="navigation_profile">Profil</string>
+</resources>

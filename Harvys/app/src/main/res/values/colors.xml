@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium Black + Gold + Navy Theme for Harvy's Luxury Suit Rental -->
+    
+    <!-- Primary: Deep Navy Blue (Background & Cards) -->
+    <color name="navy_deep">#0D1B2A</color>
+    <color name="navy_medium">#1B2838</color>
+    <color name="navy_light">#2A3F5F</color>
+    
+    <!-- Secondary: Rich Black (Surfaces) -->
+    <color name="black">#121212</color>
+    <color name="black_light">#1E1E1E</color>
+    <color name="black_medium">#2D2D2D</color>
+    
+    <!-- Accent: Luxury Gold (Buttons, Icons, CTAs) -->
+    <color name="gold">#D4AF37</color>
+    <color name="gold_bright">#FFD700</color>
+    <color name="gold_dark">#B8941F</color>
+    <color name="gold_light">#E8C547</color>
+    
+    <!-- Legacy color names (for backward compatibility) -->
+    <color name="dark_blue">#0D1B2A</color>
+    <color name="dark_blue_medium">#1B2838</color>
+    <color name="dark_blue_light">#2A3F5F</color>
+    
+    <!-- Text colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="white_secondary">#E0E0E0</color>
+    <color name="gray_light">#B0B0B0</color>
+    <color name="gray_medium">#808080</color>
+    <color name="gray_dark">#4A4A4A</color>
+    
+    <!-- Status colors with gold tint -->
+    <color name="success">#4CAF50</color>
+    <color name="error">#F44336</color>
+    <color name="warning">#FFB74D</color>
+    
+    <!-- Gold variants for shadows/gradients -->
+    <color name="gold_shadow">#40D4AF37</color>
+    <color name="gold_gradient_start">#D4AF37</color>
+    <color name="gold_gradient_end">#FFD700</color>
+    
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+</resources>
